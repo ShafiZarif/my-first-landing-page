@@ -6,3 +6,12 @@ body {
   min-height: 100vh;
   margin: 0;
 }
+
+.header {
+  background-color: #1f2937;
+  display: flex;
+  flex-flow: column nowrap;
+  padding: 18px 140px 72px 140px;
+  min-height: 400px;
+  min-width: fit-content;
+}
