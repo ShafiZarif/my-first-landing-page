@@ -115,3 +115,12 @@ body {
   gap: 48px;
   flex-wrap: wrap; /* Allows cards to wrap nicely on mobile layout */
 }
+
+.cards-row .image-placeholder {
+  width: 145px;
+  height: 145px;
+  border: 3px solid #3b82f6; /* Vibrant blue border */
+  border-radius: 20px;       /* Smooth rounded corners */
+  margin-bottom: 12px;
+  background-color: transparent;
+}
