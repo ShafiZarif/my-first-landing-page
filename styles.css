@@ -172,3 +172,12 @@ body {
   justify-content: space-between;
   border-radius: 6px;
 }
+
+.action {
+  background-color: transparent;
+  padding: 80px 180px 80px 180px;
+  max-height: 350px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
