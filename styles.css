@@ -108,3 +108,10 @@ body {
   margin-bottom: 45px;
   letter-spacing: -0.5px;
 }
+
+.cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap; /* Allows cards to wrap nicely on mobile layout */
+}
