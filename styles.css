@@ -64,3 +64,15 @@ body {
   font-size: 18px;
   color: #e5e7eb;
 }
+
+.header-body .header-button {
+  border: none;
+  border-radius: 8px;
+  height: 35px;
+  width: 120px;
+  font-size: 18px;
+  font-weight: 700;
+  background-color: #3882f6;
+  color: #f9faf8;
+  margin-top: 12px;
+}
