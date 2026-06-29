@@ -42,3 +42,9 @@ body {
   color: #e5e7eb;
   font-size: 18px;
 }
+
+.header-body {
+  display: flex;
+  gap: 32px;
+  margin-top: 130px;
+}
