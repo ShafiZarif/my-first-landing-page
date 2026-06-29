@@ -48,3 +48,8 @@ body {
   gap: 32px;
   margin-top: 130px;
 }
+
+.header-body-left {
+  display: flex;
+  flex-flow: column wrap;
+}
