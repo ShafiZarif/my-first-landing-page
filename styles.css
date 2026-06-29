@@ -165,12 +165,13 @@ body {
 
 .action-placeholder {
   background-color: #3882f6;
-  padding: 40px 100px 40px 100px;
+  padding: 40px 90px 40px 90px;
   flex-grow: 1;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   border-radius: 6px;
+  align-items: center;
 }
 
 .action {
