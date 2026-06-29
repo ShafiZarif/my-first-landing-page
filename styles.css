@@ -53,3 +53,9 @@ body {
   display: flex;
   flex-flow: column wrap;
 }
+
+.header-body-title {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
