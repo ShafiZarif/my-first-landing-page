@@ -197,3 +197,12 @@ body {
 .action-subtext {
   color: #e5e7eb;
 }
+
+.action-button {
+  background-color: transparent;
+  border: 1.5px solid #e5e7eb;
+  color: #f9faf8;
+  border-radius: 8px;
+  width: 100px;
+  height: 28px;
+}
