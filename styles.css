@@ -182,3 +182,8 @@ body {
   display: flex;
   justify-content: center;
 }
+
+.action-texts {
+  display: flex;
+  flex-flow: column wrap;
+}
