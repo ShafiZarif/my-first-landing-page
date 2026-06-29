@@ -15,3 +15,10 @@ body {
   min-height: 400px;
   min-width: fit-content;
 }
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  align-content: center;
+}
