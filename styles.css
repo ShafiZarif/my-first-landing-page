@@ -132,3 +132,10 @@ body {
   align-items: center;
   width: 145px; /* Restricts width so text wraps exactly like the image */
 }
+
+.card-text {
+  font-size: 0.875rem; /* Roughly 14px */
+  color: #475569;       /* Muted slate-gray */
+  line-height: 1.3;
+  text-align: center;
+}
