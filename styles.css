@@ -13,7 +13,6 @@ body {
   flex-flow: column nowrap;
   padding: 18px 200px 72px;
   min-height: 400px;
-  min-width: fit-content;
 }
 
 .header-top {
