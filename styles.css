@@ -91,9 +91,7 @@ body {
 }
 
 .information {
-  max-width: 1100px;
-  width: 100%;
-  padding: 40px;
+  padding: 40px 100px;
   text-align: center;
   background-color: #ffffff;
   display: flex;
